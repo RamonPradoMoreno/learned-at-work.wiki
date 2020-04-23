@@ -1,4 +1,4 @@
-# Logstash
+# Kibana
 
 ## What is it?
 
