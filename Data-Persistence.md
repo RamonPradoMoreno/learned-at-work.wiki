@@ -121,6 +121,7 @@ services:
             # Volume for logs persistence
             #- type: bind
              - type: volume
+              # Source can be used to define the name of the volume if needed.
               #source: ./logs
               target: /usr/share/elasticsearch/data
 ```
