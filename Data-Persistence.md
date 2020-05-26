@@ -106,9 +106,15 @@ services:
               target: /usr/share/elasticsearch/data
 ...
 ```
+
+
+
 ## Tips
+
 ### Windows
- If you want to make the volumes of a compose work on windows change the `bind` mounts, for the last example it would be:
+
+ If you want to make the volumes of a compose work on windows use the short syntax. I haven't found any documentation supporting this but it works:
+
 ```yml
 version: '3.7'
 services: 
@@ -118,14 +124,10 @@ services:
         networks: 
             - elk_net
         volumes:
-            # Volume for logs persistence
-            #- type: bind
-             - type: volume
-              # Source can be used to define the name of the volume if needed.
-              #source: ./logs
-              target: /usr/share/elasticsearch/data
+        	# Volume for logs persistence
+        	- ./logs:/usr/share/elasticsearch/data
 ```
-The problem is that you won't be able to copy files to the volume from the local file system.
+
 ## Sources and more info
 
 1. Volumes and mounts in [docker-compose.yml](https://docs.docker.com/compose/compose-file/#volumes).
