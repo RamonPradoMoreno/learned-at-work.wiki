@@ -1,5 +1,3 @@
-# Data Persistence
-
 This is a summary for quick use, it is not the Bible. I hope it helps you! :smiley:
 
 People will usually use the term *volume* to describe a *mount* because it is a bit confusing. 
@@ -107,9 +105,9 @@ services:
 ...
 ```
 
-
-
 ## Tips
+
+
 
 ### Windows
 
@@ -124,8 +122,8 @@ services:
         networks: 
             - elk_net
         volumes:
-        	# Volume for logs persistence
-        	- ./logs:/usr/share/elasticsearch/data
+            # Volume for logs persistence
+            - ./logs:/usr/share/elasticsearch/data
 ```
 
 ## Sources and more info
