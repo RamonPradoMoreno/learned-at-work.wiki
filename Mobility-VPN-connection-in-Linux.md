@@ -1,6 +1,4 @@
-# Mobility VPN connection in Linux
-
-This document explains how to connect to Indra's VPN service from a computer running `FEDORA 31`. It should work in any linux environment.
+This page explains how to connect to Indra's VPN service from a computer running `FEDORA 31`. It should work in any linux environment.
 
 ## Requirements
 
