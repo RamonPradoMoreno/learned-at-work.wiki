@@ -11,3 +11,6 @@ I currently use a Linux machine running Fedora 32. Take into account that all tu
    > "A good programmer is someone who always looks both ways before crossing a one-way street" *Doug Linder*
 
    > “Simplicity is prerequisite for reliability.” *Edsger Dijkstra*
+
+   > “There are only two hard things in computer science: cache invalidation and naming things.” *Phil Karlton*
+
