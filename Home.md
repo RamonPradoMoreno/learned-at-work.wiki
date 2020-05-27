@@ -8,4 +8,6 @@ I currently use a Linux machine running Fedora 32. Take into account that all tu
    
    > "Any intelligent fool can make things bigger, more complex, and more violent. It takes a touch of genius — and a lot of courage to move in the opposite direction." *E.F. Schumacher*
    
-   > "A good programmer is someone who always looks both ways before crossing a one-way street" *Doug Linder* 
+   > "A good programmer is someone who always looks both ways before crossing a one-way street" *Doug Linder*
+
+   > “Simplicity is prerequisite for reliability.” *Edsger Dijkstra*
