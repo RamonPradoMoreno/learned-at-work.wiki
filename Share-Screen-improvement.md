@@ -1,0 +1,1 @@
+Wayland is the default GNOME display server and sharing screen with wayland might be a pain in the ass. You can [make gnome use Xorg](https://docs.fedoraproject.org/en-US/quick-docs/configuring-xorg-as-default-gnome-session/) instead. I don't like the solution because is a bit like a downgrade but it works great, at least, sharing screen from Teams desktop application.
