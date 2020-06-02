@@ -1,5 +1,5 @@
 * [Home](https://github.com/RamonPradoMoreno/learned-at-work/wiki)
-* [Linux in a company environment]()
+* [Linux for work]()
   * [VPN](https://github.com/RamonPradoMoreno/learned-at-work/wiki/Mobility-VPN-connection-in-Linux)
   * [Share Screen improved](https://github.com/RamonPradoMoreno/learned-at-work/wiki/Share-Screen-improvement)
 * [Docker]()
