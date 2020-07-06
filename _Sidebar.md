@@ -14,3 +14,4 @@
   * [Kibana](https://github.com/RamonPradoMoreno/learned-at-work/wiki/Kibana)
   * [Playground](https://github.com/RamonPradoMoreno/elk-docker-playground)
   * [Using it for container metrics](https://github.com/RamonPradoMoreno/quarkus-performance-test)
+* [Mongo](https://github.com/RamonPradoMoreno/learned-at-work/wiki/Mongo)
